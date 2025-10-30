@@ -1,0 +1,671 @@
+@import url("./global.css");
+
+body {
+    background-color: var(--color-black);
+    /* mudar a cor do fundo */
+}
+
+header {
+    display: flex;
+    /* permite organizar de forma flexivel */
+    justify-content: space-evenly;
+    /*distribui os itens de forma igual */
+    align-items: center;
+    padding: 20px 0px;
+}
+
+.nav-header ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-header-item {
+    color: var(--color-grey);
+    font-family: var(--font-title);
+    text-decoration: none;
+}
+
+.active {
+    color: var(--color-pink);
+    font-weight: bold;
+}
+
+.btn-header {
+    background-color: var(--color-pink);
+    padding: 8px 24px;
+    border-radius: 10px;
+    color: var(--color-white);
+    text-decoration: none;
+    font-family: var(--font-title);
+    font-weight: bold;
+}
+
+.menu-mobile{
+    display: none;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 60px 0px;
+}
+
+.content-main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+main .section-indicator {
+    align-self: self-start;
+    border-radius: 10px;
+}
+
+.section-indicator {
+    display: flex;
+    gap: 8px;
+    color: var(--color-pink);
+    border: 1px solid var(--color-d-gray);
+    padding: 10px 12px;
+    font-family: var(--font-title);
+    font-weight: bold;
+    font-size: var(--font-body4);
+}
+
+h1 {
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-weight: bold;
+    font-size: var(--font-h1);
+    width: 549px;
+    text-transform: capitalize;
+}
+
+span {
+    color: var(--color-pink);
+}
+
+.main-p {
+    color: var(--color-grey);
+    font-family: var(--font-body);
+    font-size: var(--font-body2);
+    height: 50px;
+    width: 513px;
+}
+
+.container-btn-main {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-primary {
+    background-color: var(--color-pink);
+    color: var(--color-white);
+    padding: 14px 24px;
+    border-radius: 10px;
+    font-family: var(--font-body);
+    text-decoration: none;
+    font-size: var(--font-body2);
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    box-shadow: 0px 0px 6px 0px rgba(255, 255, 255, 0.829);
+}
+
+
+.btn-secondary {
+    display: flex;
+    gap: 6px;
+    color: var(--color-white);
+    font-family: var(--font-body);
+    border: 1.5px solid var(--color-d-gray);
+    padding: 14px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: var(--font-body3);
+    align-items: center;
+}
+
+.btn-secondary:hover {
+    box-shadow: 0px 0px 6px 0px rgba(128, 128, 128, 0.774);
+}
+
+.section-statistics {
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-l-black);
+    padding: 40px 0px;
+    gap: 56px;
+}
+
+.statistics-item {
+    display: flex;
+    flex-direction: column;
+    /*para organizar em colunas*/
+    gap: 20px;
+    text-align: center;
+
+}
+
+.statistics-number {
+    font-family: var(--font-title);
+    font-size: var(--font-h2);
+    color: var(--color-pink);
+}
+
+.statistics-description {
+    font-family: var(--font-body);
+    font-size: var(--font-body2);
+}
+
+div .section-indicator {
+    border-radius: 24px;
+    padding: 12px 20px;
+}
+
+
+.section-destiny {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    padding: 40px 0px;
+}
+
+.content-destiny {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.content-destiny p {
+    width: 572px;
+
+}
+
+.cards-destiny-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-destiny {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 324px;
+    background-color: var(--color-l-black);
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.card-destiny:hover {
+    box-shadow: 0px 0px 6px 0px var(--color-pink);
+    transform: scale(1.05);
+}
+
+.card-destiny-informations {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card-destiny-informations h3 {
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-size: var(--font-h3);
+    text-align: center;
+}
+
+.card-destiny-informations p {
+    font-size: 18px;
+}
+
+.destiny-reviews {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.destiny-reviews-stars {
+    display: flex;
+    gap: 5px;
+}
+
+.destiny-reviews p {
+    font-size: var(--font-body4);
+}
+
+.destiny-details {
+    display: flex;
+    justify-content: space-between;
+}
+
+.destiny-details-duration {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.destiny-details-duration p {
+    font-size: var(--font-body4);
+}
+
+.destiny-card-price {
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: var(--font-h4);
+    font-weight: bold;
+}
+
+.btn-book-now {
+    text-align: center;
+    color: var(--color-white);
+    background-color: var(--color-pink);
+    font-family: var(--font-title);
+    padding: 10px 0px;
+    border-radius: 9.15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: var(--font-body3);
+}
+
+.section-highlights {
+    display: flex;
+    gap: 60px;
+    flex-direction: column;
+    padding: 60px 0px;
+    background-color: var(--color-l-black);
+
+}
+
+.section-highlights .content-destiny p {
+    font-size: 18px;
+}
+
+.container-cards-highlights {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+
+}
+
+.card-highlights {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 363px;
+    padding: 80px 35px;
+    background-color: var(--color-black);
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card-highlights:hover {
+    box-shadow: 0px 0px 6px 0px var(--color-white);
+    transform: scale(1.05);
+}
+
+
+
+.card-highlights p {
+    font-family: var(--font-title);
+    font-size: var(--font-body3);
+}
+
+
+.card-highlights h3 {
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: var(--font-h4);
+    font-weight: bold;
+}
+
+.section-testimonials {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 60px;
+    padding: 40px;
+}
+
+.container-reviews {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card-review {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    background-color: var(--color-l-black);
+    width: 364px;
+    border-radius: 20px;
+    gap: 10px;
+}
+
+.user-review {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.card-review h3 {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.infor-user-testimony p {
+    font-size: var(--font-body4);
+    width: 304px;
+    font-weight: 500;
+
+}
+
+.section-faq {
+    display: flex;
+    background-color: var(--color-l-black);
+    padding: 40px 0px;
+    gap: 60px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.faq-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    width: 1138px;
+    background-color: var(--color-black);
+    border-radius: 10px;
+    border-bottom: 1px solid var(--color-d-gray);
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.faq-item:hover {
+    background-color: var(--color-pink);
+
+}
+
+.faq-item h3 {
+    font-weight: bold;
+    font-size: var(--font-h4);
+}
+
+.section-faq .content-destiny p {
+    font-size: 18px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 0px;
+}
+
+.footer-navigation {
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+.footer-navigation-item {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.footer-navigation-item h2 {
+    font-size: var(--font-body1);
+    font-family: var(--font-body);
+    font-weight: 400;
+}
+
+.footer-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    list-style: none;
+}
+
+.footer-nav ul li a {
+    text-decoration: none;
+    color: var(--color-grey);
+    font-family: var(--font-body);
+    font-size: var(--font-body2);
+}
+
+.footer-updates {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-updates h2 {
+    font-size: var(--font-body1);
+    font-family: var(--font-body);
+    font-weight: 400;
+    width: 198px;
+}
+
+.footer-updates form {
+    display: flex;
+    justify-content: space-between;
+    width: 385px;
+    border-bottom: 0.5px solid var(--color-d-gray);
+    padding-bottom: 16px;
+}
+
+.footer-updates form input {
+    padding: 12px 2px;
+    background-color: transparent;
+    color: var(--color-white);
+    font-size: var(--font-body2);
+    outline: none;
+}
+
+.footer-updates form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-pink);
+    border-radius: 100%;
+    padding: 11px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-updates form button:hover {
+    background-color: #a10073;
+}
+
+/* ----------------------- RESPONSIVIDADE ------------------- */
+
+
+@media(max-width:884px) {
+
+    main {
+        display: flex;
+        gap: 10px;
+    }
+
+    h1 {
+        font-size: 40px;
+        width: 500px;
+    }
+
+    .illustration-hero {
+        width: 350px;
+    }
+
+    .card-destiny {
+        width: 300px;
+    }
+
+    .destiny-reviews p {
+        font-size: 12px;
+    }
+
+    .card-highlights {
+        width: 290px;
+        padding: 50px 35px;
+    }
+
+    .container-reviews {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .faq-item {
+        width: 850px;
+    }
+
+    .logo-footer {
+        display: none;
+    }
+
+    .footer-navigation-item{
+        display: flex;
+        width: 100px;
+    }
+
+
+}
+
+@media(max-width:480px) {
+
+    .menu-mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .menu-mobile span {
+        padding: 2px 15px;
+        background-color:var(--color-pink);
+    }
+
+    .nav-header, .container-btn-header{
+        display: none;
+    }
+
+
+    main {
+        flex-direction: column-reverse;
+    }
+
+    .content-main {
+        width: 380px;
+    }
+
+    .content-main h1 {
+        font-size: 25px;
+        width: 380px;
+    }
+
+    .content-main p {
+        width: 380px;
+    }
+
+    .btn-primary {
+        display: flex;
+        align-items: center;
+        font-size: 16px;
+        text-align: center;
+        padding: 18px;
+    }
+
+    .btn-secondary {
+        padding: 18px;
+    }
+
+    .section-statistics {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .content-destiny {
+        display: flex;
+        justify-content: center;
+        width: 380px;
+    }
+
+    div .section-indicator {
+        font-size: 11px;
+        padding: 12px;
+    }
+
+    .content-destiny h2 {
+        font-size: 25px;
+    }
+
+    .content-destiny p {
+        width: 380px;
+    }
+
+    .section-highlights .content-destiny p {
+        width: 380px;
+    }
+
+    .cards-destiny-container {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .container-cards-highlights {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card-highlights {
+        width: 280px;
+    }
+
+    .section-destiny {
+        align-items: center;
+    }
+
+    .section-highlights {
+        align-items: center;
+    }
+
+    .container-reviews {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .faq-item {
+        width: 350px;
+    }
+
+    .faq-item h3 {
+        font-size: 19px;
+        width: 260px;
+    }
+
+    footer {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-navigation {
+        display: flex;
+        flex-direction: column;
+    }
+
+
+
+}
